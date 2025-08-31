@@ -1,0 +1,7 @@
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/UrlShortenerApplicationTests.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/application/ports/useCases/CreateUrlMappingUseCaseTest.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/application/ports/useCases/GetCompleteAddressFromUrlMappingUseCase.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/infrastruct/input/RedirectControllerTest.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/infrastruct/input/UrlMappingControllerTest.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/infrastruct/output/codification/UrlBase64DecodeAdapterTest.java
+/home/pedronotebook/project/url-shortener/src/test/java/rosario/url_shortener/infrastruct/output/codification/UrlBase64EncodeAdapterTest.java

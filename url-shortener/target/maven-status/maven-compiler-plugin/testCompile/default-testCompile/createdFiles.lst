@@ -1,0 +1,7 @@
+rosario/url_shortener/infrastruct/input/RedirectControllerTest.class
+rosario/url_shortener/UrlShortenerApplicationTests.class
+rosario/url_shortener/infrastruct/output/codification/UrlBase64EncodeAdapterTest.class
+rosario/url_shortener/infrastruct/output/codification/UrlBase64DecodeAdapterTest.class
+rosario/url_shortener/infrastruct/input/UrlMappingControllerTest.class
+rosario/url_shortener/application/ports/useCases/CreateUrlMappingUseCaseTest.class
+rosario/url_shortener/application/ports/useCases/GetCompleteAddressFromUrlMappingUseCase.class
